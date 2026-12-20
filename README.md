@@ -184,7 +184,7 @@ Autonomous_Thoracic_Diagnosis
 
 Clone the repository
 
-git clone https://github.com/KuldeepBNikam/Autonomous_Thoracic_Diagnosis.git
+git clone https://github.com/PratigyaPal/Autonomous_Thoracic_Diagnosis.git
 cd Autonomous_Thoracic_Diagnosis
 
 Create environment
@@ -244,7 +244,7 @@ It should not be used for real medical diagnosis without professional medical su
 
 👨‍💻 Author
 
-Kuldeep Nikam
+Pratigya Pal
 
 GitHub
-https://github.com/KuldeepBNikam
+https://github.com/Pratigya Pal
