@@ -26,8 +26,8 @@ setup(
 
     name = "HyperLung-XR",
     version = "0.0.1",
-    author = "Kuldeep Nikam",
-    author_email= "kuldeepnikam2782@gmail.com",
+    author = "Pratigya Pal",
+    author_email= "pratigyapal02@gmail.com",
     install_requires = get_requirements(r"F:\CDAC\AutonomousThoracicDiagnosis\requirement_dev.txt"),
     packages = find_packages(exclude=("experiment", "notebooks", "tests"))
     
